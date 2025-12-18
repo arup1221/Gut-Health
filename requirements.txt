@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain_community
+langchain_core
+langchain_groq
+faiss-cpu
+streamlit
+tavily-python
+watchdog
+dotenv
+langgraph
+langgraph-cli[inmem]
