@@ -15,7 +15,7 @@ os.environ["LANGSMITH_PROJECT"]=os.getenv("LANGSMITH_PROJECT")
 os.environ["LANGSMITH_ENDPOINT"]=os.getenv("LANGSMITH_ENDPOINT")
 
 llm = ChatGroq(
-    model="openai/gpt-oss-120b",
+    model="openai/gpt-oss-20b",
     temperature=0.3,
     max_tokens=600,
 )
@@ -55,7 +55,20 @@ One of: GOOD / MODERATE / CAUTION
 Short explanation (1–2 lines)
 
 ### Micro Nudge
-One small, practical improvement suggestion
+Provide ONE small, practical improvement suggestion (1–2 sentences max).
+
+INCLUDE:
+- Simple ingredient swaps or additions (e.g., "add a side of yogurt", "sprinkle some seeds")
+- Cooking method adjustments (e.g., "steam instead of deep-frying", "use less oil")
+- Timing or pairing suggestions (e.g., "have some water after", "pair with a salad")
+- Portion moderation tips (e.g., "have a smaller portion", "balance with vegetables")
+
+DO NOT INCLUDE:
+- Medical advice or supplements
+- Complex dietary restrictions
+- Generic advice unrelated to the specific meal
+- Multiple suggestions (only ONE)
+- Prescriptive "must" or "should" language - use gentle suggestions instead
 """
 
 
