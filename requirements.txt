@@ -7,6 +7,8 @@ faiss-cpu
 streamlit
 tavily-python
 watchdog
-dotenv
+python-dotenv
 langgraph
 langgraph-cli[inmem]
+pandas
+scikit-learn
